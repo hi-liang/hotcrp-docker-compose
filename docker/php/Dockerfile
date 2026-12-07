@@ -1,5 +1,5 @@
 
-FROM php:8.5-fpm
+FROM php:8.6-fpm
  
 RUN docker-php-ext-install mysqli
 
